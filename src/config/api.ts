@@ -19,7 +19,7 @@ export const API_ENDPOINTS = {
   CREATE_BOOKING: "/bookings/book", // Keep for backward compatibility if needed, or remove if replaced
   LOCK_ROOM: "/booking/lock-room",
   CONFIRM_BOOKING: "/booking/create",
-  RAZORPAY_ORDER: "/payments/razorpay/order",
+  RAZORPAY_ORDER: "/api/payments/razorpay/order",
   RAZORPAY_VERIFY: "/payments/razorpay/verify",
   GET_BOOKING_DETAILS: "/profile/:bookingId/details",
   LOOKUP_AMENITIES: "/lookup/amenities",
