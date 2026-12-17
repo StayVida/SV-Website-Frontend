@@ -21,7 +21,7 @@ export const API_ENDPOINTS = {
   CONFIRM_BOOKING: "/booking/create",
   RAZORPAY_ORDER: "/api/payments/razorpay/order",
   RAZORPAY_VERIFY: "/api/payments/razorpay/verify",
-  GET_BOOKING_DETAILS: "/profile/:bookingId/details",
+  GET_BOOKING_DETAILS: "api/profile/:bookingId/details",
   LOOKUP_AMENITIES: "/lookup/amenities",
   LOOKUP_FEATURES: "/lookup/features",
   LOOKUP_TAGS: "/lookup/tags",
