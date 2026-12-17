@@ -11,6 +11,7 @@ const getBaseUrl = (): string => {
       "NEXT_PUBLIC_BASE_URL environment variable is not set. Please check your .env file."
     );
     return "https://api.stayvida.in"; // Fallback to avoid crash
+    // return "https://sv-website-backend.onrender.com";
   }
   
   try {
@@ -20,6 +21,8 @@ const getBaseUrl = (): string => {
       `Invalid NEXT_PUBLIC_BASE_URL format: "${baseUrl}". Please provide a valid URL (e.g., https://api.example.com)`
     );
     return "https://api.stayvida.in"; // Fallback
+    // return "https://sv-website-backend.onrender.com";
+
   }
   
   return baseUrl;
