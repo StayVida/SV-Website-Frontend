@@ -99,7 +99,7 @@ const ProfilePage = () => {
     queryFn: async () => {
       if (!authData?.token) return null;
       const res = await getUserWallet();
-      return res?.data?.balance ?? null;
+      return res?.balance ?? 0;
     },
     enabled: !!authData?.token
   });

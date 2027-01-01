@@ -144,15 +144,12 @@ export const validatePromoCode = async (code: string): Promise<boolean> => {
 };
 
 export interface WalletResponse {
-    status: number;
-    message: string;
-    data: {
-        balance: number;
-    };
+    balance: number;
+    user_id: number;
 }
 
 export const getUserWallet = async (): Promise<WalletResponse> => {
-    const response = await apiClient.get('api/profile/wallet');
+    const response = await apiClient.get('/api/profile/wallet');
     return response.data;
 };
 
